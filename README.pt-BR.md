@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch agora faz parte da coleção [KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons).** Novas versões, issues e ⭐ Stars ficam lá. [Ir para Senga Sketch](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.pt-BR.md). Este repositório continua no ar para que os links antigos funcionem.
+
 <div align="center">
 
 <img src="docs/assets/banner-pt.jpg" alt="Senga Sketch: um clique transforma 3D em desenho a nanquim. Um add-on gratuito para Blender" width="820">

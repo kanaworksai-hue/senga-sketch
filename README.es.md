@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch ahora forma parte de la colección [KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons).** Las nuevas versiones, los issues y las ⭐ Stars están allí. [Ir a Senga Sketch](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.es.md). Este repositorio sigue en línea para que los enlaces antiguos funcionen.
+
 <div align="center">
 
 <img src="docs/assets/banner-es.jpg" alt="Senga Sketch: con un clic, tu 3D se convierte en un dibujo a pluma y tinta. Un add-on gratuito para Blender" width="820">

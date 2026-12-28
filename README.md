@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch は [KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons) に引っ越しました。** 最新版の配布、不具合の報告、⭐ Star は、これからそちらでお願いします。[Senga Sketch のページはこちら](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.md)。このリポジトリも、これまでのリンクのために残しておきます。
+
 <div align="center">
 
 <img src="docs/assets/banner-ja.jpg" alt="Senga Sketch：ボタンひとつで、3Dがペンで描いた線画に。Blender 用の無料アドオン" width="820">

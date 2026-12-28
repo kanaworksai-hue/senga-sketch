@@ -1,3 +1,5 @@
+> Senga Sketch has moved. Use the up-to-date instructions: https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/AGENTS.md
+
 # Senga Sketch — instructions for AI agents
 
 The human only says something like *"make my Blender scene look hand-drawn"*, *「線画っぽくして」*,

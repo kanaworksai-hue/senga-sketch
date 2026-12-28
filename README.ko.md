@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch 저장소가 [KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons)로 이전했습니다.** 새 버전 배포, 버그 제보, ⭐ Star는 이제 통합 저장소에서 받습니다. [Senga Sketch 페이지로 가기](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.ko.md). 기존 링크를 위해 이 저장소도 그대로 남겨 둡니다.
+
 <div align="center">
 
 <img src="docs/assets/banner-ko.jpg" alt="Senga Sketch: 클릭 한 번으로 3D를 펜으로 그린 선화로. 무료 Blender 애드온" width="820">

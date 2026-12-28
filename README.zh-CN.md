@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch 已搬到 [KanaWorks Blender Add-ons 合集](https://github.com/kanaworksai-hue/kanaworks-blender-addons)。** 新版本、问题反馈和 ⭐ Star 今后都在合集那边。[前往 Senga Sketch 页面](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.zh-CN.md)。本仓库会保留，以前的链接仍然有效。
+
 <div align="center">
 
 <img src="docs/assets/banner-zh.jpg" alt="Senga Sketch：一键把 3D 变成钢笔线画。免费的 Blender 插件" width="820">

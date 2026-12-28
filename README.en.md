@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **📦 Senga Sketch has moved to [KanaWorks Blender Add-ons](https://github.com/kanaworksai-hue/kanaworks-blender-addons).** New versions, issues and ⭐ Stars now live in the collection. [Go to Senga Sketch](https://github.com/kanaworksai-hue/kanaworks-blender-addons/blob/main/addons/senga-sketch/README.en.md). This repository stays online so that existing links keep working.
+
 <div align="center">
 
 <img src="docs/assets/banner-en.jpg" alt="Senga Sketch: one click turns 3D into a pen-and-ink drawing. A free add-on for Blender" width="820">
